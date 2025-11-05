@@ -17,3 +17,25 @@
 	height: 45px;
 	width: 45px;
 }
+
+.lmj-logo:hover {
+    animation: lmj-logo-spin infinite 20s linear;
+}
+
+@keyframes lmj-logo-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.lmj-banner h1 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 24px;
+    margin: 0;
+}
+.lmj-banner img {
+    margin-left: 16px;
+}
